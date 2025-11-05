@@ -1,0 +1,15 @@
+.nav{
+    display: flex;
+    gap: 15px;
+}
+.nav a 
+{
+    text-decoration: none;
+    border: 2px solid black;
+    padding: 10px 12px;
+    
+}
+.TABLE{
+    border-radius: 2OPX;
+    border-color: black;
+}
